@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harajyemenalsaree.pages.dev/sitemap.xml
